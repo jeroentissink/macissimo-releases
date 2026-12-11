@@ -18,7 +18,7 @@ This repository hosts official `.dmg` release archives for **Macissimo for Mac**
 ## Requirements
 
 * A running [Navidrome](https://navidrome.org) server and user account (Macissimo does not include music or a streaming subscription).
-* **Mac:** Apple silicon Mac (see [Releases](https://github.com) for `.dmg` downloads, or download via the Mac App Store).
+* **Mac:** Apple silicon Mac (see [Releases](https://github.com/jeroentissink/macissimo-releases/releases) for `.dmg` downloads, or download via the Mac App Store).
 
 ## Links
 
