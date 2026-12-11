@@ -1,3 +1,6 @@
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/4c41b316-7525-4022-a2b9-82a4046b0014" />
+
+
 # Macissimo Releases
 
 **Macissimo** is a free, native Navidrome music player for Mac, iPhone, iPad, and Apple TV (with a companion Apple Watch app).
